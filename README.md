@@ -19,7 +19,7 @@ Backend developer with 4+ years building production Python systems for a 500-emp
 
 ## 🏆 Highlighted Work
 
-**[Ana — WhatsApp AI HR Assistant](https://github.com/mateusLDK)**  
+**Ana — WhatsApp AI HR Assistant**  
 24/7 AI assistant for 500+ employees. Python + Agno + DeepSeek + LanceDB RAG. Meta WhatsApp Business API. Replaced manual HR query handling entirely.
 
 **[People Analytics Platform — MiniPreço](https://github.com/MateusLDK/hr-analytics-dashboard)**  
